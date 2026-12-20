@@ -14,6 +14,7 @@ A curated list of awesome tools, integrations, and resources dedicated to AI age
 ## Productivity & Integration
 
 *   **gog** - Google integration for calendar, drive, and gmail. Allows AI assistants to manage your schedule and documents seamlessly.
+*   **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ## Web Research & Search
 
